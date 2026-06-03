@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.vscode/
+cycle_log.txt
+data_memory.txt
